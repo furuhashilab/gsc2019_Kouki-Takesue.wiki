@@ -1,0 +1,1 @@
+© Furuhashi Laboratory/Kouki Takesue, CC BY 4.0
