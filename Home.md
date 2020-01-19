@@ -1,7 +1,11 @@
 # OSM UPDATE CHECKERのwikiへようこそ！
 ![logo](https://github.com/kouki-T/imagebox/blob/master/bitmap.png)
   
-**OpenStreetMap Update Checker(OSMUC)** は[OpenStreetMap](https://www.openstreetmap.org/#map=17/35.25231/139.99620)が提供するchangesetデータを取得して、更新頻度をヒートマップで表示するwebサービス（予定）です。<br>
+**OpenStreetMap Update Checker(OSMUC)** は[OpenStreetMap](https://www.openstreetmap.org/#map=17/35.25231/139.99620)が提供するchangesetデータを取得して、更新頻度をヒートマップで表示するwebサービスです。<br>
 <br>
 このページではOSMUCの解決しようとする問題とその仕組み、使い方についてまとめています。
+
+# 公式サイト
+https://osmuc.herokuapp.com/
+
 
